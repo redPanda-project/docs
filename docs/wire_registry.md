@@ -80,7 +80,7 @@ garlic layer (`CMD_DELIVER_ACKED`) or via `FlaschenpostPut.return_path`, and tra
 | File | Content |
 | --- | --- |
 | `commands.proto` | Node-to-node payloads of the original protocol: peer list entries, the Kademlia DHT messages, `JobAck`, the MS02 `FlaschenpostPut` deposit and the `PandaMessage` envelope. |
-| `outbound.proto` | Outbound Handle service v1: register/fetch/ack-fetch/revoke/subscribe/notify request-response pairs, the `MailItem` payload, `RoutingAck`, the `OhNodeRecord` used for OH redundancy, and the shared `Status` enum. |
+| `outbound.proto` | Outbound Handle service v1: register/fetch/ack-fetch/revoke/subscribe/notify request-response pairs, the `MailItem` payload, `RoutingAck`, the `OhNodeRecord` announced in the DHT for mailbox discovery (with the owner's encrypted proof, `owner_proof`), and the shared `Status` enum (including `OH_ID_MISMATCH` for a mailbox id that is not derived from its auth key). See [MS02b](milestones/ms02b_oh_discovery_forwarding.md#decisions-2026-12-22). |
 
 ## Known drift sources
 

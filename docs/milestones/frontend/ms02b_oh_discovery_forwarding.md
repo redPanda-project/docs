@@ -16,6 +16,8 @@
 > **Master-Spec**: [Master-Spec im docs-Repo](https://github.com/redPanda-project/docs/blob/main/docs/milestones/ms02b_oh_discovery_forwarding.md) — MS02b ist fast vollständig Backend-Arbeit.
 > **Backend-Alignment**: [Backend MS02b](https://github.com/redPanda-project/docs/blob/main/docs/milestones/backend/ms02b_oh_discovery_forwarding.md).
 
+> **Postfach-Kennung (2026-12-22):** Die App leitet die `oh_id` aus dem Auth-Schlüssel des Postfachs ab und unterschreibt bei Registrierung und Verlängerung zusätzlich, welcher Knoten es bis wann hält (`RegisterOhRequest.owner_signature`). Postfächer früherer Form leert sie, ohne sie zu verlängern, und entfernt sie bei Ablauf oder nach drei gleichen Ablehnungen in Folge; sie legt neue an und meldet sie der Gegenseite. Ein Weg zu einem Postfach früherer Form der Gegenseite endet beim Gastgeber selbst. Festlegungen: [Decisions 2026-12-22](https://github.com/redPanda-project/docs/blob/main/docs/milestones/ms02b_oh_discovery_forwarding.md#decisions-2026-12-22).
+
 ## Scope (Frontend)
 
 1. **QR-Endpoint bleibt der kurzfristige Auflösungspfad**: Der Channel-QR (v2) trägt bereits

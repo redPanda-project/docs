@@ -17,7 +17,7 @@ An **Outbound Handle (OH)** is a server-bound delivery endpoint.
 *   **Purpose**: It is the "Address" where a user can be reached *at this moment*.
 *   **Structure (OHDescriptor)**:
     ** `server_endpoint`: IP/Port of the Full Node hosting the OH.
-    ** `handle_id`: Opaque ID at that server.
+    ** `handle_id`: 20-byte mailbox ID (`oh_id`), derived from `OH_auth_pub` (see link:milestones/ms02b_oh_discovery_forwarding.md#decisions-2026-12-22[MS02b Decisions 2026-12-22]).
     ** `OH_auth_pub`: Public key to verify sender authorization.
 
 === 3. Reverse Garlic Block (RGB)
