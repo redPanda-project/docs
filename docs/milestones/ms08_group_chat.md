@@ -338,6 +338,27 @@ eigenem Metadaten-Design.
     Channel-ACKs sind normale v5-Nachrichten (`ack_message_id`, Feld 6) —
     jedes Mitglied sieht die ACKs der anderen.
 
+14. **Postfachwechsel eines Mitglieds (2026-12-22):** Jedes Mitglied,
+    auch der Admin, meldet ein neues Gruppen-Postfach allen anderen mit der
+    `GroupControl`-Aktion `member_mailbox_update = 3 {oh_id, oh_endpoint}` als
+    normale, vom Absender authentisierte Gruppennachricht (v5). Empfänger
+    ersetzen damit nur das Postfach **des Absenders** (`oh_endpoint` im Format
+    `host:port`, höchstens 47 Zeichen); Clients ohne diese Aktion verwerfen
+    sie. Der Umzug stößt **keine Rotation** an; die Rotationsauslöser bleiben
+    die aus Decision 12.
+    - **Antwort-Regel:** Wer durch eine Meldung ein *geändertes* Postfach lernt
+      und selbst ein Postfach mit abgeleiteter Kennung
+      ([MS02b, Decision 7](ms02b_oh_discovery_forwarding.md#decisions-2026-12-22))
+      hat, sendet diesem Mitglied einmal das eigene. Eine unveränderte Meldung
+      löst nichts aus, eine Schleife entsteht nicht.
+    - **Zustellsicherheit:** Der eigene Eintrag in der gespeicherten
+      Mitgliederliste wird erst umgestellt, wenn jedes Mitglied mit bekanntem
+      Postfach „stored" quittiert hat; Mitglieder ohne bekanntes Postfach
+      werden übergangen. Solange er abweicht, ist die Meldung offen: Sie geht an
+      Mitglieder ohne Quittung erneut, mit wachsendem Abstand (1, 2, 4 … 30
+      min), nach einem Neustart an alle. Stellt eine Rotation den eigenen
+      Eintrag auf einen früheren Stand, ist die Meldung wieder offen.
+
 ## Open Questions
 
 Answered by the sdd05 spike (see Decisions above):

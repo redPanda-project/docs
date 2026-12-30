@@ -125,6 +125,13 @@ Gruppengröße hart auf 20 begrenzt (Service + UI, Decision 2).
 ### 6. Key Rotation & Membership (Decision 3/12)
 
 - Trigger: jede Membership-Änderung (kein periodischer Trigger in v1).
+- Postfachwechsel (2026-12-22, Master-Spec Decision 14): jedes Mitglied,
+  auch der Admin, sendet `member_mailbox_update {oh_id, oh_endpoint}` als
+  v5-Gruppennachricht an alle; Empfänger ersetzen nur das Postfach des
+  Absenders. Kein Rotationsauslöser. Wer ein geändertes Postfach lernt und
+  selbst eines mit abgeleiteter Kennung hat, sendet diesem Mitglied einmal das
+  eigene. Der eigene Eintrag wird erst umgestellt, wenn alle Mitglieder mit
+  bekanntem Postfach „stored" quittiert haben (die übrigen werden übergangen); bis dahin wird mit wachsendem Abstand erneut gesendet.
 - Admin: neues Secret, `key_epoch + 1`, Sealed Rotation an alle Ziel-Mitglieder,
   lokal Chains ableiten, Secret löschen.
 - Empfänger: Rotation installieren (Chains + K_out ableiten, Secret löschen),
