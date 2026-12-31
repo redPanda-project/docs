@@ -364,7 +364,7 @@ eigenem Metadaten-Design.
 Answered by the sdd05 spike (see Decisions above):
 
 1. ~~Maximum group size?~~ → 20 (Decision 2).
-2. ~~Multiple admins?~~ → one admin (creator) in v1 (Decision 9).
+2. ~~Multiple admins?~~ → one admin (creator) in v1 (Decision 9); since 2026-12 several admins with equal rights, see [the frontend spec, section 7](frontend/ms08_group_chat.md).
 3. ~~Conflicting group state between admins?~~ → moot with a single admin (Decision 9).
 4. ~~Sender Keys vs. per-member encryption?~~ → epoch sender keys (Decision 3).
 5. ~~"Join via link" flow?~~ → join handshake over an existing 1:1 channel, purely peer-to-peer; QR/link invites descoped (Decision 8).
