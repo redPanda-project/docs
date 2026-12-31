@@ -52,6 +52,7 @@ Spiegeln divergieren und werden beim nächsten Sync überschrieben.
 | MS10 | Pictures in 1:1 chats | N/A | [Done](frontend/ms10_pictures.md) | Frontend only |
 | MS11 | Read, online, last online | N/A | [Done](frontend/ms11_read_and_online.md) | Frontend only |
 | MS12 | Names in pairing | N/A | [Done](frontend/ms12_names_in_pairing.md) | Frontend only |
+| MS13 | Replies, reactions, message times | N/A | [Done](frontend/ms13_replies_and_reactions.md) | Frontend only |
 
 ## Dependency Graph (Backend → Frontend)
 
