@@ -1,6 +1,6 @@
 # Milestone Status Overview
 
-> Last updated: 2026-07-09
+> Last updated: 2026-12-31
 
 ## Struktur
 
@@ -49,6 +49,9 @@ Spiegeln divergieren und werden beim nächsten Sync überschrieben.
 | MS07 | Push Notifications | [Missing](backend/ms07_push_notifications.md) | [Missing](frontend/ms07_push_notifications.md) | [Full](ms07_push_notifications.md) |
 | MS08 | Group Chat | [N/A](backend/ms08_group_chat.md) | [Done](frontend/ms08_group_chat.md) | [Full](ms08_group_chat.md) |
 | MS09 | Incentive System | [Missing](backend/ms09_incentive_system.md) | [Missing](frontend/ms09_incentive_system.md) | [Full](ms09_incentive_system.md) |
+| MS10 | Pictures in 1:1 chats | N/A | [Done](frontend/ms10_pictures.md) | Frontend only |
+| MS11 | Read, online, last online | N/A | [Done](frontend/ms11_read_and_online.md) | Frontend only |
+| MS12 | Names in pairing | N/A | [Done](frontend/ms12_names_in_pairing.md) | Frontend only |
 
 ## Dependency Graph (Backend → Frontend)
 

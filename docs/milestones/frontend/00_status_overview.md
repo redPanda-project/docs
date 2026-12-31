@@ -1,6 +1,6 @@
 # Frontend Milestones — Status Overview
 
-> Last updated: 2026-07-09 (Frontend-MS08 Done)
+> Last updated: 2026-12-31 (Frontend-MS10 bis MS12 Done)
 
 Frontend-Milestones werden **nach dem jeweiligen Backend-Milestone** umgesetzt. Das Frontend setzt auf den fertigen Backend-APIs auf.
 
@@ -28,6 +28,9 @@ Frontend-Milestones werden **nach dem jeweiligen Backend-Milestone** umgesetzt. 
 | [MS07](ms07_push_notifications.md) | Push Registration & Background Fetch | Missing | Blocked bis Backend MS07 Done |
 | [MS08](ms08_group_chat.md) | Group Chat (rein Frontend) | Done | Umgesetzt in mobile [#40](https://github.com/redPanda-project/redpanda-mobile/pull/40) (2026-07-09) entlang der sdd05-Decisions (Epochen-Sender-Keys, max. 20 Mitglieder, Envelope v5/v6) — kein Backend-Anteil |
 | [MS09](ms09_incentive_system.md) | Reputation Client | Missing | Blocked bis Backend MS09 Done |
+| [MS10](ms10_pictures.md) | Bilder im Einzelchat | Done | iOS ungeprüft |
+| [MS11](ms11_read_and_online.md) | Gelesen, Online, zuletzt online | Done | – |
+| [MS12](ms12_names_in_pairing.md) | Namen beim Koppeln | Done | – |
 
 ## Component Readiness
 
