@@ -31,6 +31,7 @@ Frontend-Milestones werden **nach dem jeweiligen Backend-Milestone** umgesetzt. 
 | [MS10](ms10_pictures.md) | Bilder im Einzelchat | Done | iOS ungeprüft |
 | [MS11](ms11_read_and_online.md) | Gelesen, Online, zuletzt online | Done | – |
 | [MS12](ms12_names_in_pairing.md) | Namen beim Koppeln | Done | – |
+| [MS13](ms13_replies_and_reactions.md) | Antworten, Reaktionen, Weg einer Nachricht | Done | – |
 
 ## Component Readiness
 
